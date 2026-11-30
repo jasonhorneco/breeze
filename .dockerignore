@@ -109,3 +109,31 @@ internal
 # Misc
 *.tgz
 *.tar.gz
+
+# Keep local credentials out of nested build contexts.
+**/.env
+**/.env.*
+**/.envrc
+**/*.env
+**/*.env.*
+!**/.env.example
+!**/.env.*.example
+!**/*.env.example
+!**/*.env.*.example
+**/secrets
+**/secrets/**
+**/credentials
+**/credentials/**
+**/credentials.json
+**/secrets.json
+**/secrets.yml
+**/secrets.yaml
+**/*.key
+**/*.pem
+**/*.p12
+**/*.pfx
+**/id_rsa
+**/id_ed25519
+# Public root certificates required by the API's attestation verification.
+!apps/api/src/services/attestation/appleAppAttestRootCA.pem
+!apps/api/src/services/attestation/googleHardwareAttestationRoots.pem
