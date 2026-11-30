@@ -154,8 +154,13 @@ research-eval-summary.md
 !.env.*.example
 !*.env.example
 !*.env.*.example
-secrets/
-credentials/
+# Root folders are local; nested source folders may legitimately use these names.
+/secrets/
+/credentials/
+.secrets/
+.credentials/
+*.secret
+*.secrets
 credentials.json
 secrets.json
 secrets.yml
