@@ -146,3 +146,26 @@ research-eval-summary.md
 
 # Integration TimingSequencer plans, written under CI (W07a, #10751)
 apps/api/shard-plan-*.json
+
+# Local credentials and machine-only configuration
+.env
+.env.*
+.envrc
+*.env
+*.env.*
+!.env.example
+!.env.*.example
+!*.env.example
+!*.env.*.example
+secrets/
+credentials/
+credentials.json
+secrets.json
+secrets.yml
+secrets.yaml
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_ed25519
