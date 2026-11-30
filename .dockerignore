@@ -121,10 +121,13 @@ internal
 !**/.env.*.example
 !**/*.env.example
 !**/*.env.*.example
-**/secrets
-**/secrets/**
-**/credentials
-**/credentials/**
+# Root folders and explicitly local nested folders only, not source directories.
+secrets
+credentials
+**/.secrets
+**/.credentials
+**/*.secret
+**/*.secrets
 **/credentials.json
 **/secrets.json
 **/secrets.yml
@@ -138,3 +141,11 @@ internal
 # Public root certificates required by the API's attestation verification.
 !apps/api/src/services/attestation/appleAppAttestRootCA.pem
 !apps/api/src/services/attestation/googleHardwareAttestationRoots.pem
+
+# Exact, checked-in development fixtures, not local keys.
+!apps/m365-communications-executor/src/test/fixtures/client-cert.pem
+!apps/m365-communications-executor/src/test/fixtures/client-key.pem
+!apps/m365-graph-actions-executor/src/test/fixtures/client-cert.pem
+!apps/m365-graph-actions-executor/src/test/fixtures/client-key.pem
+!apps/m365-graph-read-executor/src/test/fixtures/client-cert.pem
+!apps/m365-graph-read-executor/src/test/fixtures/client-key.pem
